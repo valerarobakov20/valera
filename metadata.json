@@ -1,0 +1,8 @@
+{
+  "name": "Zenith OS",
+  "description": "A high-performance, web-based operating system simulation inspired by modern design principles, featuring a window management system, virtual file system, and Gemini AI integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
